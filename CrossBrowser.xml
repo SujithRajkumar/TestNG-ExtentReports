@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" parallel= "tests" verbose="10">
+  <test thread-count="2" name="Test1">
+	  <parameter name ="browser" value="chrome"></parameter>
+    <classes>
+      <class name="com.moffit.Testscripts.Option1"/>
+      <class name="com.moffit.Testscripts.InvalidDataAssertion"/>
+    </classes>
+  </test> 
+  <test thread-count="5" name="Test2">
+	  <parameter name ="browser" value="edge"></parameter>
+    <classes>
+      <class name="com.moffit.Testscripts.Option1"/>
+      <class name="com.moffit.Testscripts.InvalidDataAssertion"/>
+    </classes>
+  </test> 
+</suite> 
